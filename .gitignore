@@ -1,0 +1,12 @@
+# Runtime data: accounts, ride history and uploaded headshots
+uberProject.json
+*.jpg
+*.jpeg
+*.png
+*.gif
+*.webp
+!screenshots/*.png
+
+__pycache__/
+*.pyc
+.DS_Store

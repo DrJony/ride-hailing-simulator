@@ -1,0 +1,113 @@
+{
+  "Customer": [
+    {
+      "id": "customer1",
+      "password": "change-me",
+      "headshot": null,
+      "currentZone": "1",
+      "riding": false,
+      "serverAddress": []
+    },
+    {
+      "id": "customer2",
+      "password": "change-me",
+      "headshot": null,
+      "currentZone": "1",
+      "riding": false,
+      "serverAddress": []
+    }
+  ],
+  "Driver": [
+    {
+      "id": "driver1",
+      "password": "change-me",
+      "headshot": null,
+      "currentZone": "1",
+      "available": true,
+      "model": "Ford",
+      "color": "Black",
+      "plateNumber": 111,
+      "serverAddress": []
+    },
+    {
+      "id": "driver2",
+      "password": "change-me",
+      "headshot": null,
+      "currentZone": "1",
+      "available": true,
+      "model": "Mazda",
+      "color": "Red",
+      "plateNumber": 222,
+      "serverAddress": []
+    }
+  ],
+  "server": [
+    {}
+  ],
+  "rideInfo": [],
+  "zones": [
+    {
+      "zoneId": "1",
+      "zoneLocation": [
+        0,
+        0
+      ]
+    },
+    {
+      "zoneId": "2",
+      "zoneLocation": [
+        1,
+        0
+      ]
+    },
+    {
+      "zoneId": "3",
+      "zoneLocation": [
+        2,
+        0
+      ]
+    },
+    {
+      "zoneId": "4",
+      "zoneLocation": [
+        0,
+        1
+      ]
+    },
+    {
+      "zoneId": "5",
+      "zoneLocation": [
+        1,
+        1
+      ]
+    },
+    {
+      "zoneId": "6",
+      "zoneLocation": [
+        2,
+        1
+      ]
+    },
+    {
+      "zoneId": "7",
+      "zoneLocation": [
+        0,
+        2
+      ]
+    },
+    {
+      "zoneId": "8",
+      "zoneLocation": [
+        1,
+        2
+      ]
+    },
+    {
+      "zoneId": "9",
+      "zoneLocation": [
+        2,
+        2
+      ]
+    }
+  ]
+}
