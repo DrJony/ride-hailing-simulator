@@ -4,6 +4,8 @@ A client-server ride-hailing simulation in Python. Customers request rides and d
 
 Built by Homero Gonzalez and Jonathan Agamez as a college networking project in Fall 2026. The original repository, with the full commit history, is [HomeroGonzalez69/networkingUberProject](https://github.com/HomeroGonzalez69/networkingUberProject).
 
+Claude helped prepare this copy (README and screenshots). The project code is unchanged from the original repository.
+
 ![A driver choosing a requested ride, with the route on a map](screenshots/driver-requests.png)
 
 ## Who built what
